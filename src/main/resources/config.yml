@@ -1,0 +1,80 @@
+settings:
+  vanish-on-staff-mode: true
+  night-vision: true
+  auto-enable-on-join: false
+  discord-invite: "discord.gg/ashborn"
+
+  built-in-commands:
+    ban:
+      enabled: true
+      broadcast: true
+    mute:
+      enabled: true
+      broadcast: true
+    kick:
+      enabled: true
+      broadcast: true
+    warn:
+      enabled: true
+      broadcast: false
+    tempban:
+      enabled: true
+      broadcast: true
+    tempmute:
+      enabled: true
+      broadcast: true
+    vanish:
+      enabled: true
+
+commands:
+  warn: "ashbornwarn %player% %reason%"
+  mute: "ashbornmute %player% %reason%"
+  temp-mute: "ashborntempmute %player% %duration% %reason%"
+  kick: "ashbornkick %player% %reason%"
+  ban: "ashbornban %player% %reason%"
+  temp-ban: "ashborntempban %player% %duration% %reason%"
+  unban: "ashbornunban %player%"
+  unmute: "ashbornunmute %player%"
+  history: "ashbornhistory %player%"
+  vanish-on: "ashbornvanish"
+  vanish-off: "ashbornvanish"
+
+items:
+  teleporter:
+    slot: 0
+    material: COMPASS
+    name: "✦ Teleporter ✦"
+  inspector:
+    slot: 1
+    material: BOOK
+    name: "✦ Inspector ✦"
+  freeze:
+    slot: 2
+    material: PACKED_ICE
+    name: "✦ Freeze ✦"
+  invsee:
+    slot: 3
+    material: CHEST
+    name: "✦ InvSee ✦"
+    command: "invsee %player%"
+  punish:
+    slot: 4
+    material: ANVIL
+    name: "✦ Punish ✦"
+  leave-staffmode:
+    slot: 5
+    material: BARRIER
+    name: "✦ Leave Staff Mode ✦"
+  vanish:
+    slot: 6
+    material: FEATHER
+    name: "✦ Vanish ✦"
+    command: "ashbornvanish"
+  tphere:
+    slot: 7
+    material: ENDER_PEARL
+    name: "✦ TpHere ✦"
+  stafflist:
+    slot: 8
+    material: CLOCK
+    name: "✦ Staff List ✦"

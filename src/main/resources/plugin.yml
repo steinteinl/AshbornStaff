@@ -1,0 +1,110 @@
+name: AshbornStaff
+version: '${version}'
+main: de.lbegms.ashbornStaff.AshbornStaff
+api-version: '1.21'
+authors: [LBeGMS]
+description: Staff mode plugin with built-in punishment commands
+softdepend: [LibertyBans]
+
+permissions:
+  ashbornstaff.staffmode:
+    description: Allows entering staff mode
+    default: op
+  ashbornstaff.staffmode.others:
+    description: Allows toggling staff mode for others
+    default: op
+  ashbornstaff.staffmode.bypass:
+    description: Bypass staff mode restrictions
+    default: op
+  ashbornstaff.freeze:
+    description: Allows freezing players
+    default: op
+  ashbornstaff.admin:
+    description: Allows configuring the plugin
+    default: op
+  ashbornstaff.ban:
+    description: Allows /ashbornban command
+    default: op
+  ashbornstaff.mute:
+    description: Allows /ashbornmute command
+    default: op
+  ashbornstaff.kick:
+    description: Allows /ashbornkick command
+    default: op
+  ashbornstaff.warn:
+    description: Allows /ashbornwarn command
+    default: op
+  ashbornstaff.tempban:
+    description: Allows /ashborntempban command
+    default: op
+  ashbornstaff.tempmute:
+    description: Allows /ashborntempmute command
+    default: op
+  ashbornstaff.unban:
+    description: Allows /ashbornunban command
+    default: op
+  ashbornstaff.unmute:
+    description: Allows /ashbornunmute command
+    default: op
+  ashbornstaff.vanish:
+    description: Allows /ashbornvanish command
+    default: op
+  ashbornstaff.randomtp:
+    description: Allows /ashbornrandomtp command
+    default: op
+  ashbornstaff.invsee:
+    description: Allows /invsee command
+    default: op
+
+commands:
+  staffmode:
+    description: Toggle staff mode
+    aliases: [sm, staff]
+    permission: ashbornstaff.staffmode
+  freeze:
+    description: Freeze a player
+    aliases: [ss, freez]
+    permission: ashbornstaff.freeze
+  staffchat:
+    description: Staff chat
+    aliases: [sc]
+    permission: ashbornstaff.staffmode
+  ashbornstaff:
+    description: Configure AshbornStaff
+    aliases: [as]
+    permission: ashbornstaff.admin
+  ashbornban:
+    description: Ban a player
+    permission: ashbornstaff.ban
+  ashborntempban:
+    description: Temporary ban a player
+    permission: ashbornstaff.tempban
+  ashbornmute:
+    description: Mute a player
+    permission: ashbornstaff.mute
+  ashborntempmute:
+    description: Temporary mute a player
+    permission: ashbornstaff.tempmute
+  ashbornkick:
+    description: Kick a player
+    permission: ashbornstaff.kick
+  ashbornwarn:
+    description: Warn a player
+    permission: ashbornstaff.warn
+  ashbornunban:
+    description: Unban a player
+    permission: ashbornstaff.unban
+  ashbornunmute:
+    description: Unmute a player
+    permission: ashbornstaff.unmute
+  ashbornvanish:
+    description: Toggle vanish
+    permission: ashbornstaff.vanish
+  ashbornrandomtp:
+    description: Random teleport
+    permission: ashbornstaff.randomtp
+    aliases: [rtp, randomtp]
+  invsee:
+    description: See a player's inventory
+    permission: ashbornstaff.invsee
+    aliases: [inv, inventorysee]
